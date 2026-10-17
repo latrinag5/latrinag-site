@@ -82,9 +82,9 @@ export default function Home() {
   My passion for uncovering tax-preferred and capital-efficient options
   grows every day through training and mentorship from my network of 
   experienced specialists. I bring curiosity, energy, and a results-first 
-  mindset to every conversation, with a focus on conservative, 
+  mindset to every conversation. My focus is on stress-tested, conservative, 
   well-structured strategies built on realistic assumptions and clearly 
-  defined outcomes and am honored to walk alongside each family I serve.
+  defined outcomes and I am honored to walk alongside each family I serve.
 </p>
         </div>
       </section>
