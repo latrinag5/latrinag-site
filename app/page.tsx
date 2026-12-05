@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Phone, ArrowRight } from "lucide-react";
+import { Phone, Mail, ArrowRight } from "lucide-react";
 
 export default function Home() {
   return (
@@ -34,58 +34,60 @@ export default function Home() {
           <div className="flex items-center justify-center gap-3 mb-8">
             <span className="h-px w-10 bg-[var(--copper)]" />
             <span className="text-xs tracking-[0.35em] uppercase text-[var(--copper-light)]">
-              LJG Financial
+              Build it. Fund it. Protect it. Pass it on.
             </span>
             <span className="h-px w-10 bg-[var(--copper)]" />
           </div>
 
           <h1 className="font-display text-5xl md:text-6xl leading-[1.1] mb-6 text-[var(--ivory)]">
-            Personal Access.<br />
-            <em className="italic text-[var(--copper-light)]">Strategic Solutions.</em>
+            4 Questions. Your Real Numbers.<br />
+            <em className="italic text-[var(--copper-light)]">A Plan Designed to Last.</em>
           </h1>
 
           <p className="text-[var(--ivory-dim)] text-lg font-light max-w-xl mx-auto">
-  LaTrina Gerstberger — Licensed Insurance Producer
-</p>
+            LaTrina Gerstberger &mdash; Licensed Life Insurance Agent
+          </p>
         </div>
       </section>
 
       {/* About */}
       <section className="px-6 md:px-16 py-24 border-b border-[var(--line)]">
         <div className="max-w-3xl mx-auto space-y-6 text-[var(--ivory-dim)] leading-relaxed text-[15px] md:text-base">
+          <p className="font-display text-2xl md:text-3xl leading-snug text-[var(--ivory)]">
+            Retirement isn&rsquo;t about chasing short-term returns. It&rsquo;s about
+            finding the money you&rsquo;re losing without realizing it and putting it
+            to work for the long game.
+          </p>
           <p>
-  I’m LaTrina, and I love helping business owners and families get clear on
-  the big questions that keep them up at night. What happens to the business 
-  when I step back? How do I plan for taxes and protect the legacy I've worked
-  so hard to build? How can my capital work in more than one place at a time?
-</p>
-<p>
-  I’m a licensed insurance producer with a passion for serving, and I work
-  within a collaborative network of specialists in advanced planning, case
-  design, and retirement optimization. For business owners, I understand 
-  growth comes first. Your capital is already working hard, and planning for 
-  retirement can get pushed to the side. But what if you didn't have to 
-  choose between growing your business and planning for your future? I help
-  owners explore whether there's a tax-advantaged way to do both.
-</p>
-<p>
-  <strong className="font-medium text-[var(--ivory)]">
-    My role is to be your guide from the first conversation forward.
-  </strong>{" "}
-  I take the time to understand your goals and your business, gather the
-  right information, and make the right introductions. Then I stay with you
-  through annual reviews. The specialists handle the technical design and
-  stress-testing, and we make sure everything is explained in detail
-  so you always know where you stand.
-</p>
-<p>
-  My passion for uncovering tax-preferred and capital-efficient options
-  grows every day through training and mentorship from my network of 
-  experienced experts. I bring curiosity, energy, and a results-first 
-  mindset to every conversation. My focus is on stress-tested, conservative, 
-  well-structured strategies built on realistic assumptions and clearly 
-  defined outcomes and I am honored to walk alongside each family I serve.
-</p>
+            My family builds and renovates homes. A house that was solid 20 years ago
+            still needs an inspection to last the next 50, because wiring ages, roofs
+            take hail and pipes crack. Retirement plans are no different.
+          </p>
+          <p>
+            Whether you&rsquo;re starting from bare ground or already have a plan and a
+            team in place, I help business owners answer questions like these:
+          </p>
+          <ul className="space-y-3 pl-1">
+            <li>🏗️ Is my retirement plan built to carry the load, or just built?</li>
+            <li>🔍 Where am I losing money without realizing it?</li>
+            <li>💼 Is my capital working in more than one place?</li>
+            <li>🛡️ If something happened to me, would my family and business be protected?</li>
+            <li>🔑 What will I pass on, and how much of it will actually reach the next generation?</li>
+          </ul>
+          <p>
+            The best place to start is the four questions that matter most to your
+            retirement. Most people have never seen theirs answered with their own
+            numbers.
+          </p>
+          <p>
+            <strong className="font-medium text-[var(--ivory)]">
+              My passion is helping business owners keep their capital working where it
+              earns the most, while still building the retirement and legacy they&rsquo;ve
+              worked so hard for.
+            </strong>{" "}
+            When your plan calls for advanced strategies, I bring an experienced team
+            of specialists to the table.
+          </p>
         </div>
       </section>
 
@@ -93,19 +95,19 @@ export default function Home() {
       <section className="px-6 md:px-16 py-24 border-b border-[var(--line)] bg-[var(--navy)]/30">
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="font-display text-3xl md:text-4xl mb-4 text-[var(--ivory)]">
-            Ready to see if retirement optimization strategies fit your planning needs?
+            Do you know your four numbers?
           </h2>
           <p className="text-[var(--ivory-dim)] mb-10">
-            Book a private introductory call, a friendly, no-pressure conversation
-  about your goals.
+            A free 30-minute Financial GPS Session. See where your current plan is
+            headed, with your own numbers. No pressure, just clarity.
           </p>
           <a
-            href="https://calendly.com/latrina-ljg/new-meeting"
+            href="https://latrinag.com/gps"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 bg-[var(--copper)] text-[var(--navy-deep)] px-8 py-4 text-sm tracking-wide font-medium hover:bg-[var(--copper-light)] transition-colors"
           >
-            Book Your Introductory Call
+            Book Your Financial GPS Session
             <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
           </a>
         </div>
@@ -124,11 +126,19 @@ export default function Home() {
   Insurance products are subject to carrier underwriting and claims-paying
   ability, and illustrated results are non-guaranteed.
 </p>
-          <div className="flex items-center justify-center gap-2 text-xs text-[var(--ivory-dim)]/50">
-            <Phone className="h-3 w-3" />
-            <a href="tel:8065726977" className="hover:text-[var(--copper-light)] transition-colors">
-              (806) 572-6977
-            </a>
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-[var(--ivory-dim)]/50">
+            <span className="flex items-center gap-2">
+              <Phone className="h-3 w-3" />
+              <a href="tel:8065726977" className="hover:text-[var(--copper-light)] transition-colors">
+                (806) 572-6977
+              </a>
+            </span>
+            <span className="flex items-center gap-2">
+              <Mail className="h-3 w-3" />
+              <a href="mailto:trina@latrinag.com" className="hover:text-[var(--copper-light)] transition-colors">
+                trina@latrinag.com
+              </a>
+            </span>
           </div>
         </div>
       </footer>

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "LJG Financial | Keep More of What Your Business Earns",
-  description: "LaTrina Gerstberger helps business owners fund their growth, keep more of what they earn, and protect what they've built, in partnership with a network of advanced planning specialists.",
+  title: "LaTrina Gerstberger | 4 Questions. Your Real Numbers. A Plan Designed to Last.",
+  description: "LaTrina Gerstberger helps business owners put their capital to work in more than one place, lay the foundation for retirement income that lasts and protect what they've built, with a team of advanced planning specialists.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
