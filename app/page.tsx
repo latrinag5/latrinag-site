@@ -60,23 +60,23 @@ export default function Home() {
           </p>
           <p>
             My family builds and renovates homes. A house that was solid 20 years ago
-            still needs an inspection to last the next 50, because wiring ages, roofs
-            take hail and pipes crack. Retirement plans are no different.
+            still needs regular inspections to last the next 50, because wiring ages, 
+            roofs suffer hail damage and pipes crack. Retirement plans are no different.
           </p>
           <p>
             Whether you&rsquo;re starting from bare ground or already have a plan and a
             team in place, I help business owners answer questions like these:
           </p>
           <ul className="space-y-3 pl-1">
-            <li>🏗️ Is my retirement plan built to carry the load, or just built?</li>
+            <li>🏗️ Is my retirement plan built to last, or will it fall short?</li>
             <li>🔍 Where am I losing money without realizing it?</li>
             <li>💼 Is my capital working in more than one place?</li>
             <li>🛡️ If something happened to me, would my family and business be protected?</li>
             <li>🔑 What will I pass on, and how much of it will actually reach the next generation?</li>
           </ul>
           <p>
-            The best place to start is the four questions that matter most to your
-            retirement. Most people have never seen theirs answered with their own
+            My favorite place to start is the four questions that matter most to your
+            retirement. Most people have never seen these answered with their own
             numbers.
           </p>
           <p>
@@ -85,8 +85,9 @@ export default function Home() {
               earns the most, while still building the retirement and legacy they&rsquo;ve
               worked so hard for.
             </strong>{" "}
-            When your plan calls for advanced strategies, I bring an experienced team
-            of specialists to the table.
+            Strong structures are built by strong teams. I work alonside an experienced team   
+            of specialists, and we collaborate with the CPA, attorney and advisors you 
+            already trust. You keep the team you have. We add innovation and strength to it.
           </p>
         </div>
       </section>
@@ -99,7 +100,7 @@ export default function Home() {
           </h2>
           <p className="text-[var(--ivory-dim)] mb-10">
             A free 30-minute Financial GPS Session. See where your current plan is
-            headed, with your own numbers. No pressure, just clarity.
+            headed, with your numbers. No pressure, just clarity.
           </p>
           <a
             href="https://latrinag.com/gps"
